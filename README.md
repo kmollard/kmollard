@@ -2,8 +2,8 @@
 
 I'm a Computing Science student at Simon Fraser University with a Statistics minor and concentrations in Information Systems and AI. Most of my work is in **data, ML, and analytics**, especially applied statistics and time series on financial data.
 
-- **Looking for:** a Winter/Spring 2027 co-op (4 or 8 months) in data engineering, data/ML, analytics, or software development
-- **Experience:** Software Engineering co-op at Terraforma Systems (legacy PHP, React/TypeScript client work). Before that, about 7 years as a particle accelerator operator at TRIUMF in a safety-critical environment.
+- **Looking for:** a Summer 2027 (May–Aug) internship or co-op in data engineering, data/ML, analytics, or software development. Open to relocating within Canada.
+- **Experience:** Incoming Analyst co-op at Service Canada (Jan–Apr 2027). Software Engineering co-op and part-time at Terraforma Systems (legacy PHP, React/TypeScript client work). Before that, about 7 years as a particle accelerator operator at TRIUMF in a safety-critical environment.
 - **Expected graduation:** December 2027
 
 ---
@@ -19,15 +19,13 @@ I'm a Computing Science student at Simon Fraser University with a Statistics min
 | [**Fuel, Gas Prices & EV Sales**](https://github.com/kmollard/353-Project) | Team of 3. Regression and correlation analysis of fossil fuel consumption, gas prices, and EV adoption across the top oil-consuming countries. |
 | [**Battleship with AI Opponents**](https://github.com/kmollard/276-Project) | Team of 5. React game with four AI difficulty levels, including a probability heat-map strategy. |
 
-*In progress: a personal fitness data pipeline.*
-
 ---
 
 #### Tools
 
 **Languages:** Python · SQL · R · JavaScript/TypeScript · PHP\
 **Data & ML:** pandas · NumPy · scikit-learn · statsmodels · arch · PyTorch · Stable-Baselines3 · Hugging Face\
-**Other:** Git · React · Jupyter · Power BI *(PL-300 in progress)*
+**Other:** Git · React · Jupyter · Power BI *(PL-300 planned)*
 
 ---
 
